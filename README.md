@@ -126,4 +126,8 @@ Issues and pull requests welcome. Please run `ruff check` and `mypy` before subm
 
 ## License
 
+<<<<<<< HEAD
 [MIT](LICENSE) © 2026 Your Name
+=======
+[MIT](LICENSE) © 2026 Aashish Kapoor
+>>>>>>> e7a9adbd09c862af2e0a36dd19fd4a024261cf6c
